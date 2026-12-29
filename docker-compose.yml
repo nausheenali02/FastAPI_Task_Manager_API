@@ -1,0 +1,12 @@
+services:
+  fastapi:
+    build: .
+    container_name: fastapi-task-manager
+    ports:
+      - "8000:8000"
+    volumes:
+      - task_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  task_data:
