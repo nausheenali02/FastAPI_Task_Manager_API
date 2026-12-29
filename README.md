@@ -194,6 +194,17 @@ The Task entity contains:
 | completed | Boolean | Completion status |
 | created_at | DateTime | Creation timestamp |
 
+## Screenshots
+
+### Swagger API Documentation
+![Swagger UI](screenshots/swagger_ui.png)
+
+### CRUD Operations
+![CRUD Operations](screenshots/crud_operation.png)
+
+### Docker Deployment
+![Docker](screenshots/docker.png)
+
 ## Learning Outcomes
 
 - Developed RESTful APIs using FastAPI.
